@@ -5,7 +5,7 @@ export const students = [
     group: "SE-101",
     year: 1,
     gpa: 3.7,
-    image: "images/students/student01.jpg"
+    image: "/images/students/student01.jpg"
   },
   {
     id: 2,
@@ -13,7 +13,7 @@ export const students = [
     group: "SE-101",
     year: 1,
     gpa: 3.4,
-    image: "images/students/student01.jpg"
+    image: "/images/students/student01.jpg"
   },
   {
     id: 3,
@@ -21,7 +21,7 @@ export const students = [
     group: "SE-102",
     year: 1,
     gpa: 3.9,
-    image: "images/students/student01.jpg"
+    image: "/images/students/student01.jpg"
   },
   {
     id: 4,
@@ -29,7 +29,7 @@ export const students = [
     group: "SE-102",
     year: 1,
     gpa: 3.2,
-    image: "images/students/student01.jpg"
+    image: "/images/students/student01.jpg"
   },
   {
     id: 5,
@@ -37,7 +37,7 @@ export const students = [
     group: "CS-201",
     year: 2,
     gpa: 3.5,
-    image: "images/students/student05.jpg"
+    image: "/images/students/student01.jpg"
   },
   {
     id: 6,
@@ -45,7 +45,7 @@ export const students = [
     group: "CS-201",
     year: 2,
     gpa: 3.8,
-    image: "images/students/student06.jpg"
+    image: "/images/students/student01.jpg"
   },
   {
     id: 7,
@@ -53,7 +53,7 @@ export const students = [
     group: "CS-202",
     year: 2,
     gpa: 3.1,
-    image: "images/students/student07.jpg"
+    image: "/images/students/student01.jpg"
   },
   {
     id: 8,
@@ -61,7 +61,7 @@ export const students = [
     group: "CS-202",
     year: 2,
     gpa: 3.6,
-    image: "images/students/student08.jpg"
+    image: "/images/students/student01.jpg"
   },
   {
     id: 9,
@@ -69,7 +69,7 @@ export const students = [
     group: "IT-301",
     year: 3,
     gpa: 3.3,
-    image: "images/students/student09.jpg"
+    image: "/images/students/student01.jpg"
   },
   {
     id: 10,
@@ -77,7 +77,7 @@ export const students = [
     group: "IT-301",
     year: 3,
     gpa: 3.9,
-    image: "images/students/student10.jpg"
+    image: "/images/students/student01.jpg"
   },
   {
     id: 11,
@@ -85,7 +85,7 @@ export const students = [
     group: "IT-302",
     year: 3,
     gpa: 2.9,
-    image: "images/students/student11.jpg"
+    image: "/images/students/student01.jpg"
   },
   {
     id: 12,
@@ -93,7 +93,7 @@ export const students = [
     group: "IT-302",
     year: 3,
     gpa: 3.4,
-    image: "images/students/student12.jpg"
+    image: "/images/students/student01.jpg"
   },
   {
     id: 13,
@@ -101,7 +101,7 @@ export const students = [
     group: "SE-401",
     year: 4,
     gpa: 3.6,
-    image: "images/students/student13.jpg"
+    image: "/images/students/student01.jpg"
   },
   {
     id: 14,
@@ -109,7 +109,7 @@ export const students = [
     group: "SE-401",
     year: 4,
     gpa: 3.8,
-    image: "images/students/student14.jpg"
+    image: "/images/students/student01.jpg"
   },
   {
     id: 15,
@@ -117,7 +117,7 @@ export const students = [
     group: "SE-402",
     year: 4,
     gpa: 3.2,
-    image: "images/students/student15.jpg"
+    image: "/images/students/student01.jpg"
   },
   {
     id: 16,
@@ -125,7 +125,7 @@ export const students = [
     group: "SE-402",
     year: 4,
     gpa: 3.1,
-    image: "images/students/student16.jpg"
+    image: "/images/students/student01.jpg"
   },
   {
     id: 17,
@@ -133,7 +133,7 @@ export const students = [
     group: "CS-203",
     year: 2,
     gpa: 2.8,
-    image: "images/students/student17.jpg"
+    image: "/images/students/student01.jpg"
   },
   {
     id: 18,
@@ -141,7 +141,7 @@ export const students = [
     group: "CS-203",
     year: 2,
     gpa: 3.7,
-    image: "images/students/student18.jpg"
+    image: "/images/students/student01.jpg"
   },
   {
     id: 19,
@@ -149,7 +149,7 @@ export const students = [
     group: "IT-101",
     year: 1,
     gpa: 3.0,
-    image: "images/students/student19.jpg"
+    image: "/images/students/student01.jpg"
   },
   {
     id: 20,
@@ -157,6 +157,6 @@ export const students = [
     group: "IT-101",
     year: 1,
     gpa: 3.5,
-    image: "images/students/student20.jpg"
+    image: "/images/students/student01.jpg"
   }
 ];
